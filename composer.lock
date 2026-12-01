@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e8020405079829f299d38993c71465c2",
+    "content-hash": "5744e3e8f11a80bef5aa2222f9b2db84",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -10745,16 +10745,16 @@
         },
         {
             "name": "judicialcouncil/courtyard-artifact",
-            "version": "0.1.520",
+            "version": "0.1.525",
             "source": {
                 "type": "git",
                 "url": "https://github.com/JudicialCouncilOfCalifornia/courtyard-artifact.git",
-                "reference": "19b1be3a8470b43cbdd2eabc64dbded2c8574aca"
+                "reference": "1a1498a1622ba4d77cdd788ec4e2fc0789bddcd4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/JudicialCouncilOfCalifornia/courtyard-artifact/zipball/19b1be3a8470b43cbdd2eabc64dbded2c8574aca",
-                "reference": "19b1be3a8470b43cbdd2eabc64dbded2c8574aca",
+                "url": "https://api.github.com/repos/JudicialCouncilOfCalifornia/courtyard-artifact/zipball/1a1498a1622ba4d77cdd788ec4e2fc0789bddcd4",
+                "reference": "1a1498a1622ba4d77cdd788ec4e2fc0789bddcd4",
                 "shasum": ""
             },
             "type": "drupal-library",
@@ -10771,10 +10771,10 @@
             "description": "A build artifact of the Courtyard Pattern Lab pattern library.",
             "support": {
                 "issues": "https://github.com/JudicialCouncilOfCalifornia/courtyard-artifact/issues",
-                "source": "https://github.com/JudicialCouncilOfCalifornia/courtyard-artifact/tree/0.1.520"
+                "source": "https://github.com/JudicialCouncilOfCalifornia/courtyard-artifact/tree/0.1.525"
             },
-            "time": "2026-11-17T00:50:00+00:00",
-            "published-time": "2026-11-17T00:54:45+00:00"
+            "time": "2026-12-01T19:38:47+00:00",
+            "published-time": "2026-12-01T19:39:41+00:00"
         },
         {
             "name": "justinrainbow/json-schema",

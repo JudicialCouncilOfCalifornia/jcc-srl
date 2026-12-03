@@ -1,7 +1,29 @@
 /* Suppressing Drupal external link icon from specific elements/components */
 .jcc-global__menu a svg.ext,
 .jcc-header-base a svg.ext,
-.jcc-tiles a svg.ext {
+.jcc-tiles a svg.ext,
+.jcc-switchboard__tile a svg.ext {
   position: absolute;
   left: -999em;
+}
+
+/*
+ * Switchboard tiles on dark backgrounds: the pattern library styles every
+ * link inside a dark switchboard with a light-yellow color and underline on
+ * hover/focus, which leaks into the light tile and is not accessible. Keep
+ * the tile's own hover styles (title underline) and the yellow focus ring.
+ */
+.jcc-switchboard--has-background-color--dark,
+.jcc-switchboard--has-background-color--dark--primary {
+  a.jcc-tile--hover:hover,
+  a.jcc-tile--hover:active,
+  a.jcc-tile--hover:focus {
+    color: #2e2e2e;
+    text-decoration: none;
+  }
+
+  a.jcc-tile--hover:active,
+  a.jcc-tile--hover:focus {
+    outline-color: #fef0c8;
+  }
 }

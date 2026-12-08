@@ -10745,16 +10745,16 @@
         },
         {
             "name": "judicialcouncil/courtyard-artifact",
-            "version": "0.1.516",
+            "version": "0.1.527",
             "source": {
                 "type": "git",
                 "url": "https://github.com/JudicialCouncilOfCalifornia/courtyard-artifact.git",
-                "reference": "36c3a75f3ace3dcc4a60fb4cd26a74c99ad0c8ae"
+                "reference": "c92520038866e32de5ffcebb264d400cac7f42ba"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/JudicialCouncilOfCalifornia/courtyard-artifact/zipball/36c3a75f3ace3dcc4a60fb4cd26a74c99ad0c8ae",
-                "reference": "36c3a75f3ace3dcc4a60fb4cd26a74c99ad0c8ae",
+                "url": "https://api.github.com/repos/JudicialCouncilOfCalifornia/courtyard-artifact/zipball/c92520038866e32de5ffcebb264d400cac7f42ba",
+                "reference": "c92520038866e32de5ffcebb264d400cac7f42ba",
                 "shasum": ""
             },
             "type": "drupal-library",
@@ -10771,10 +10771,10 @@
             "description": "A build artifact of the Courtyard Pattern Lab pattern library.",
             "support": {
                 "issues": "https://github.com/JudicialCouncilOfCalifornia/courtyard-artifact/issues",
-                "source": "https://github.com/JudicialCouncilOfCalifornia/courtyard-artifact/tree/0.1.516"
+                "source": "https://github.com/JudicialCouncilOfCalifornia/courtyard-artifact/tree/0.1.527"
             },
-            "time": "2026-11-05T18:24:53+00:00",
-            "published-time": "2026-11-05T18:27:35+00:00"
+            "time": "2026-12-08T17:25:27+00:00",
+            "published-time": "2026-12-08T17:25:50+00:00"
         },
         {
             "name": "justinrainbow/json-schema",

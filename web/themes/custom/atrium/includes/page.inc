@@ -51,15 +51,12 @@ function atrium_preprocess_page(&$variables) {
   $variables['#attached']['library'][] = 'atrium/js-back-button';
 
   // BEGIN Site Branding.
-  //Get theme logo from appearance setting.
-  $theme_logo = theme_get_setting('logo.url');
-
   //  Get basic site settings (e.g. site name for logo alt).
   $config = \Drupal::config('system.site');
   $site_name = $config->get('name');
 
-  $logo['desktop'] = $theme_logo;
-  $logo['mobile'] = $theme_logo;
+  // Home link shows the site name as text; no logo image.
+  $logo = [];
 
   $variables['site_branding'] = [
     'logo' => $logo,

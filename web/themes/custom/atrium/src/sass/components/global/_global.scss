@@ -5,3 +5,8 @@
   position: absolute;
   left: -999em;
 }
+
+/* Hat and shoe only; the footer global bar keeps its external icon. */
+.jcc-header-hat .jcc-global-bar-logo a svg.ext {
+  display: none;
+}
